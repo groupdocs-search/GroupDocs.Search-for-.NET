@@ -16,7 +16,7 @@ namespace GroupDocs.Search.Examples.CSharp.HighlightInHtml.Highlighter
         {
             if (phrase.Length < 2)
             {
-                throw new ArgumentException("The phrase must be at least 2 characters long.");
+                throw new ArgumentException("The phrase must be at least 2 words long.");
             }
 
             this.phrase = phrase;

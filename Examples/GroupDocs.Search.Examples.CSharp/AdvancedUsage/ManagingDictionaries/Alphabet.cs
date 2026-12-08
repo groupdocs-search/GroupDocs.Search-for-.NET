@@ -13,8 +13,8 @@ namespace GroupDocs.Search.Examples.CSharp.AdvancedUsage.ManagingDictionaries
 
             Utils.PrintHeaderFromPath(indexFolder);
 
-            // Creating or opening an index from the specified folder
-            Index index = new Index(indexFolder);
+            // Creating an index in the specified folder
+            Index index = new Index(indexFolder, true);
 
             if (index.Dictionaries.Alphabet.Count > 0)
             {

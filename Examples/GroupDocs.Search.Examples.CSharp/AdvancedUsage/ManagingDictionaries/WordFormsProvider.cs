@@ -28,7 +28,7 @@ namespace GroupDocs.Search.Examples.CSharp.AdvancedUsage.ManagingDictionaries
             if (word.Length > 1 &&
             word.EndsWith("y", StringComparison.InvariantCultureIgnoreCase))
             {
-                result.Add(word.Substring(0, word.Length - 1) + "is");
+                result.Add(word.Substring(0, word.Length - 1) + "ies");
             }
             result.Add(word + "s");
             result.Add(word + "es");

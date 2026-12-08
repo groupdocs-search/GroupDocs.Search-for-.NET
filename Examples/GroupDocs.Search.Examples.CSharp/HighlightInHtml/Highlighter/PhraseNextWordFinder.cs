@@ -102,7 +102,15 @@ namespace GroupDocs.Search.Examples.CSharp.HighlightInHtml.Highlighter
 
         public void Flush()
         {
-            superFinder.RemoveFoundWords(foundWords);
+            // A word at the end of the text has no separator after it
+            if (characterIndex == originalWord.Length)
+            {
+                HandleWordFound();
+            }
+            else
+            {
+                superFinder.RemoveFoundWords(foundWords);
+            }
         }
 
         private void HandleWordNotFound()

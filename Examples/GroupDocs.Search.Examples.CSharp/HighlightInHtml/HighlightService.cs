@@ -36,6 +36,12 @@ namespace GroupDocs.Search.Examples.CSharp.HighlightInHtml
                 }
             }
 
+            // Replacing the backup of a previous run
+            if (Directory.Exists(_backupPath))
+            {
+                Directory.Delete(_backupPath, true);
+            }
+
             Directory.Move(_fileInfo.FileCacheFolderPath, _backupPath);
         }
 

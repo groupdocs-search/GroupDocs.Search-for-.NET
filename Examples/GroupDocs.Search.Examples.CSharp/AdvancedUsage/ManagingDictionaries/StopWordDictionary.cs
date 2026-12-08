@@ -11,8 +11,8 @@ namespace GroupDocs.Search.Examples.CSharp.AdvancedUsage.ManagingDictionaries
 
             Utils.PrintHeaderFromPath(indexFolder);
 
-            // Creating an index from in specified folder
-            Index index = new Index(indexFolder);
+            // Creating an index in the specified folder
+            Index index = new Index(indexFolder, true);
 
             if (index.Dictionaries.StopWordDictionary.Count > 0)
             {

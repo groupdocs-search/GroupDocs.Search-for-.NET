@@ -19,7 +19,7 @@ namespace GroupDocs.Search.Examples.CSharp.AdvancedUsage.Scaling
             SearchNetworkNode[] nodes = SearchNetworkDeployment.Deploy(basePath, basePort, configuration);
             SearchNetworkNode masterNode = nodes[0];
 
-            Subscibe(masterNode);
+            Subscribe(masterNode);
 
             foreach (SearchNetworkNode node in nodes)
             {
@@ -27,7 +27,7 @@ namespace GroupDocs.Search.Examples.CSharp.AdvancedUsage.Scaling
             }
         }
 
-        public static void Subscibe(SearchNetworkNode node)
+        public static void Subscribe(SearchNetworkNode node)
         {
             node.Events.IndexingCompleted += (s, e) =>
             {

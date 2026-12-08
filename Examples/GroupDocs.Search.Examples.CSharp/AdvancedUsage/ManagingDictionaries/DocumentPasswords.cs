@@ -9,11 +9,11 @@ namespace GroupDocs.Search.Examples.CSharp.AdvancedUsage.ManagingDictionaries
         public static void Run()
         {
             string indexFolder = @"./AdvancedUsage/ManagingDictionaries/DocumentPasswords/Index";
-            string documentsFolder = Utils.DocumentsPath;
+            string documentsFolder = Utils.PasswordProtectedDocumentsPath;
 
             Utils.PrintHeaderFromPath(indexFolder);
 
-            // Creating an index from in specified folder
+            // Creating an index in the specified folder
             Index index = new Index(indexFolder);
 
             if (index.Dictionaries.DocumentPasswords.Count > 0)

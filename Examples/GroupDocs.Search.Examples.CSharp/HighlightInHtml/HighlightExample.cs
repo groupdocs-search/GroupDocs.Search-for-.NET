@@ -1,4 +1,5 @@
 ﻿using GroupDocs.Search.Results;
+using System.IO;
 
 namespace GroupDocs.Search.Examples.CSharp.HighlightInHtml
 {
@@ -9,8 +10,11 @@ namespace GroupDocs.Search.Examples.CSharp.HighlightInHtml
             string licensePath = @"D:/Licenses/Conholdate/Total/Subscription/Valid/Conholdate.Total.Product.Family.lic";
 
             // Setting licenses
-            new Aspose.Html.License().SetLicense(licensePath);
-            new GroupDocs.Viewer.License().SetLicense(licensePath);
+            if (File.Exists(licensePath))
+            {
+                new Aspose.Html.License().SetLicense(licensePath);
+                new GroupDocs.Viewer.License().SetLicense(licensePath);
+            }
 
             string basePath = @"./HighlightInHtml/HighlightExample";
             string viewerCacheFolderPath = basePath + @"/ViewerCache";
@@ -30,6 +34,11 @@ namespace GroupDocs.Search.Examples.CSharp.HighlightInHtml
             SearchResult result = index.Search(query);
 
             Utils.TraceResult(query, result);
+
+            if (result.DocumentCount == 0)
+            {
+                return;
+            }
 
             // Generating HTML
             FoundDocument foundDocument = result.GetFoundDocument(0);

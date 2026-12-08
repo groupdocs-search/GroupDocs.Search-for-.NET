@@ -23,7 +23,7 @@ namespace GroupDocs.Search.Examples.CSharp.AdvancedUsage.Searching
             string query1 = "daterange(2017-01-01 ~~ 2019-12-31)";
             SearchResult result1 = index.Search(query1);
 
-            // Search for dates using query in text form
+            // Search for dates using query in object form
             SearchQuery query2 = SearchQuery.CreateDateRangeQuery(new DateTime(2017, 1, 1), new DateTime(2019, 12, 31));
             SearchResult result2 = index.Search(query2);
 

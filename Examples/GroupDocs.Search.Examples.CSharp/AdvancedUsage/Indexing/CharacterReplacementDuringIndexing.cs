@@ -19,7 +19,7 @@ namespace GroupDocs.Search.Examples.CSharp.AdvancedUsage.Indexing
             settings.UseCharacterReplacements = true;
 
             // Creating an index in the specified folder
-            Index index = new Index(indexFolder, settings);
+            Index index = new Index(indexFolder, settings, true);
 
             // Configuring character replacements
             // Deleting all existing character replacements from the dictionary
@@ -29,7 +29,7 @@ namespace GroupDocs.Search.Examples.CSharp.AdvancedUsage.Indexing
             for (int i = 0; i < characterReplacements.Length; i++)
             {
                 char character = (char)i;
-                char replacement = Char.ToLower(character);
+                char replacement = Char.ToLowerInvariant(character);
                 characterReplacements[i] = new CharacterReplacementPair(character, replacement);
             }
             // Adding character replacements to the dictionary

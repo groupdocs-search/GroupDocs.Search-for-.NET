@@ -67,7 +67,7 @@
     <Compile Include="$(MSBuildThisFileDirectory)AdvancedUsage\Scaling\WorkingWithAttributes.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)AdvancedUsage\Scaling\ConfiguringSearchNetwork.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)AdvancedUsage\Scaling\SynchronizingShards.cs" />
-    <Compile Include="..\GroupDocs.Search.Examples.CSharp\AdvancedUsage\Scaling\OptimizingShards.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)AdvancedUsage\Scaling\OptimizingShards.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)AdvancedUsage\Scaling\DeletingDocuments.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)AdvancedUsage\Scaling\TextSearchInNetwork.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)AdvancedUsage\Scaling\SearchNetworkNodeEvents.cs" />

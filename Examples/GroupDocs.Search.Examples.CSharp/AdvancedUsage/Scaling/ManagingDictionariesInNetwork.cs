@@ -20,7 +20,7 @@ namespace GroupDocs.Search.Examples.CSharp.AdvancedUsage.Scaling
             SearchNetworkNode[] nodes = SearchNetworkDeployment.Deploy(basePath, basePort, configuration);
             SearchNetworkNode masterNode = nodes[0];
 
-            SearchNetworkNodeEvents.Subscibe(masterNode);
+            SearchNetworkNodeEvents.Subscribe(masterNode);
 
             AddSynonyms(masterNode, new string[] { "efficitur", "tristique", "venenatis" }, true);
 

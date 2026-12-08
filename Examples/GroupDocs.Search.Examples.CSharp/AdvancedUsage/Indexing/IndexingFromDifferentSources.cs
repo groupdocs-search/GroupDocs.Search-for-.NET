@@ -112,7 +112,7 @@ namespace GroupDocs.Search.Examples.CSharp.AdvancedUsage.Indexing
         public static void IndexingFromUrl()
         {
             string indexFolder = @"./AdvancedUsage/Indexing/IndexingFromDifferentSources/IndexingFromUrl";
-            string url = "http://unec.edu.az/application/uploads/2014/12/pdf-sample.pdf";
+            string url = "https://raw.githubusercontent.com/groupdocs-search/GroupDocs.Search-for-.NET/master/Examples/Resources/Documents/Lorem%20ipsum.pdf";
 
             Utils.PrintHeaderFromPath(indexFolder);
 
@@ -141,7 +141,7 @@ namespace GroupDocs.Search.Examples.CSharp.AdvancedUsage.Indexing
             index.Add(documents, options);
 
             // Searching in the index
-            string query = "files";
+            string query = "lorem";
             SearchResult result = index.Search(query);
 
             Utils.TraceResult(query, result);
@@ -202,7 +202,6 @@ namespace GroupDocs.Search.Examples.CSharp.AdvancedUsage.Indexing
             {
                 ServicePointManager.Expect100Continue = true;
                 ServicePointManager.SecurityProtocol =
-                    SecurityProtocolType.Ssl3 |
                     SecurityProtocolType.Tls |
                     SecurityProtocolType.Tls12 |
                     SecurityProtocolType.Tls11;

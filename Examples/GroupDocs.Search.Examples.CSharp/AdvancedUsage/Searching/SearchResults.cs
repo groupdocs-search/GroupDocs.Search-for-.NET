@@ -40,7 +40,7 @@ namespace GroupDocs.Search.Examples.CSharp.AdvancedUsage.Searching
                 {
                     FoundDocumentField field = document.FoundFields[j];
                     Console.WriteLine("\t\tField: " + field.FieldName);
-                    Console.WriteLine("\t\tOccurrences: " + document.OccurrenceCount);
+                    Console.WriteLine("\t\tOccurrences: " + field.OccurrenceCount);
                     // Printing found terms
                     if (field.Terms != null)
                     {

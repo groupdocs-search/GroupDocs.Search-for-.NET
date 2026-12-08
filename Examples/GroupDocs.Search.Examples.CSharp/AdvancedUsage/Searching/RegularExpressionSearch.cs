@@ -17,11 +17,11 @@ namespace GroupDocs.Search.Examples.CSharp.AdvancedUsage.Searching
             // Indexing documents from the specified folder
             index.Add(documentsFolder);
 
-            // Search for the phrase in text form
+            // Search with a regular expression in text form
             string query1 = "^^(.)\\1{1,}"; // The first caret character at the beginning indicates that this is a regular expression search query
             SearchResult result1 = index.Search(query1); // Search for two or more identical characters at the beginning of a word
 
-            // Search for the phrase in object form
+            // Search with a regular expression in object form
             SearchQuery query2 = SearchQuery.CreateRegexQuery("^(.)\\1{1,}"); // Search for two or more identical characters at the beginning of a word
             SearchResult result2 = index.Search(query2);
 

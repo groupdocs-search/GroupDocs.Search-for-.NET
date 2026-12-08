@@ -13,7 +13,7 @@ namespace GroupDocs.Search.Examples.CSharp.AdvancedUsage.ManagingDictionaries
 
             Utils.PrintHeaderFromPath(indexFolder);
 
-            // Creating an index from in specified folder
+            // Creating an index in the specified folder
             Index index = new Index(indexFolder);
 
             // Indexing documents from the specified folder

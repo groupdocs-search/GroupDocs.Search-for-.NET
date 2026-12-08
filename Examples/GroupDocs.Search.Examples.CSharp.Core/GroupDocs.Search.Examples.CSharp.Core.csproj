@@ -13,7 +13,7 @@
     <PackageReference Include="AWSSDK.Core" Version="3.7.0.12" />
     <PackageReference Include="AWSSDK.S3" Version="3.7.0.13" />
     <PackageReference Include="GroupDocs.Search" Version="26.12.0" />
-    <PackageReference Include="GroupDocs.Viewer" Version="26.4.0" />
+    <PackageReference Include="GroupDocs.Viewer" Version="24.2.0" />
     <PackageReference Include="jieba.NET" Version="0.42.2" />
     <PackageReference Include="Microsoft.Azure.Storage.Blob" Version="11.2.3" />
     <PackageReference Include="Microsoft.ML.OnnxRuntime" Version="1.22.1" />

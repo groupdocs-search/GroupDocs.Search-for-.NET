@@ -62,6 +62,13 @@ namespace GroupDocs.Search.Examples.CSharp.HighlightInHtml.Highlighter
 
         public void Flush()
         {
+            // The finders that have finished are not flushed
+            for (int i = 0; i < toRemove.Count; i++)
+            {
+                finders.Remove(toRemove[i]);
+            }
+            toRemove.Clear();
+
             for (int i = 0; i < finders.Count; i++)
             {
                 var finder = finders[i];

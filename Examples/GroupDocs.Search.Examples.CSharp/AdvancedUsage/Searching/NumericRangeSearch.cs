@@ -25,7 +25,7 @@ namespace GroupDocs.Search.Examples.CSharp.AdvancedUsage.Searching
             SearchQuery query2 = SearchQuery.CreateNumericRangeQuery(400, 4000);
             SearchResult result2 = index.Search(query2);
 
-            Utils.TraceResult(query1, result2);
+            Utils.TraceResult(query1, result1);
             Utils.TraceResult(query2.ToString(), result2);
         }
     }

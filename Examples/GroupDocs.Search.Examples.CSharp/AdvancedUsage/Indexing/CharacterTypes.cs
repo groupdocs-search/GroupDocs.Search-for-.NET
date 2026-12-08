@@ -14,7 +14,7 @@ namespace GroupDocs.Search.Examples.CSharp.AdvancedUsage.Indexing
             Utils.PrintHeaderFromPath(indexFolder);
 
             // Creating an index in the specified folder
-            Index index = new Index(indexFolder);
+            Index index = new Index(indexFolder, true);
 
             // Configuring the alphabet
             // Setting the separator type for all characters in the alphabet

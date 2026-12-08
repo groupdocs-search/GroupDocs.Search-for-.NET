@@ -124,17 +124,24 @@ namespace GroupDocs.Search.Examples.CSharp.AdvancedUsage.AISearch
             SynonymSuggestions suggestions = index.AI.SuggestSynonyms();
 
             // Taking the pairs that the model has named from both sides and that the documents have.
-            // A mutual pair is given for both of its words, so it is taken once
+            // A mutual pair can be given for both of its words, so it is taken once
             List<string[]> accepted = new List<string[]>();
+            HashSet<string> acceptedKeys = new HashSet<string>(StringComparer.Ordinal);
             foreach (ExaminedWord word in suggestions)
             {
                 for (int i = 0; i < word.SynonymCount; i++)
                 {
                     SuggestedSynonym synonym = word.GetSynonym(i);
-                    if (synonym.IsMutual && word.DocumentCount > 0 && synonym.DocumentCount > 0 &&
-                        string.CompareOrdinal(word.Word, synonym.Word) < 0)
+                    if (synonym.IsMutual && word.DocumentCount > 0 && synonym.DocumentCount > 0)
                     {
-                        accepted.Add(new string[] { word.Word, synonym.Word });
+                        // A word has no line breaks, so a line break divides the words of a key
+                        string key = string.CompareOrdinal(word.Word, synonym.Word) < 0 ?
+                            word.Word + "\n" + synonym.Word :
+                            synonym.Word + "\n" + word.Word;
+                        if (acceptedKeys.Add(key))
+                        {
+                            accepted.Add(new string[] { word.Word, synonym.Word });
+                        }
                     }
                 }
             }

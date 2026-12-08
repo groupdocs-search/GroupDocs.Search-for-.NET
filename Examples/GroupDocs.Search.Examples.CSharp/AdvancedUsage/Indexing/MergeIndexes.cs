@@ -22,7 +22,7 @@ namespace GroupDocs.Search.Examples.CSharp.AdvancedUsage.Indexing
             index2.Add(documentsFolder2); // Indexing documents
 
             MergeOptions options = new MergeOptions();
-            options.Cancellation = new Cancellation(); // Creating cancellation object to be able to cancel the oparation
+            options.Cancellation = new Cancellation(); // Creating cancellation object to be able to cancel the operation
             options.Cancellation.CancelAfter(5000); // Setting a time limit for the operation of 5 seconds
 
             Console.WriteLine("\nBefore merge index1:");

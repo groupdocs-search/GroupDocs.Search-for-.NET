@@ -83,6 +83,10 @@ namespace GroupDocs.Search.Examples.CSharp.AdvancedUsage.Searching
 
             // Search for the word 'ipsum'
             SearchResult result = index.Search("ipsum");
+            if (result.DocumentCount == 0)
+            {
+                return;
+            }
 
             // Assigning highlight options
             HighlightOptions options = new HighlightOptions();

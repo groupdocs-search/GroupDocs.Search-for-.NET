@@ -38,7 +38,7 @@ namespace GroupDocs.Search.Examples.CSharp.BasicUsage
             // Wildcard search query
             {
                 string query = "?ffect";
-                SearchResult result = index.Search(query); // Search for words 'affect', 'effect', ets.
+                SearchResult result = index.Search(query); // Search for words 'affect', 'effect', etc.
                 Console.WriteLine("Query: " + query);
                 Console.WriteLine("Documents: " + result.DocumentCount);
                 Console.WriteLine("Occurrences: " + result.OccurrenceCount);
@@ -113,7 +113,7 @@ namespace GroupDocs.Search.Examples.CSharp.BasicUsage
             // Boolean search query 2
             {
                 string query = "FileName: Engl?(1~3) OR Content: (3456 AND consequat)";
-                // Search for documents whose paths contain 'English', 'England', ets., or documents containing both '3456' and 'consequat' in the content
+                // Search for documents whose paths contain 'English', 'England', etc., or documents containing both '3456' and 'consequat' in the content
                 SearchResult result = index.Search(query);
                 Console.WriteLine("Query: " + query);
                 Console.WriteLine("Documents: " + result.DocumentCount);

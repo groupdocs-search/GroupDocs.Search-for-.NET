@@ -24,13 +24,16 @@ namespace GroupDocs.Search.Examples.CSharp.AdvancedUsage.Scaling
             SearchNetworkNode[] nodes = SearchNetworkDeployment.Deploy(basePath, basePort, configuration);
             SearchNetworkNode masterNode = nodes[0];
 
-            SearchNetworkNodeEvents.Subscibe(masterNode);
+            SearchNetworkNodeEvents.Subscribe(masterNode);
 
             IndexingDocuments.AddDirectories(masterNode, Utils.DocumentsPath);
 
             List<NetworkFoundDocument> documents = TextSearchInNetwork.SearchAll(masterNode, "resources", false);
 
-            HighlightInDocument(masterNode, documents[0], 3);
+            if (documents.Count > 0)
+            {
+                HighlightInDocument(masterNode, documents[0], 3);
+            }
 
             foreach (SearchNetworkNode node in nodes)
             {

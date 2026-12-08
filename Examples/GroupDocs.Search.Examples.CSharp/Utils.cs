@@ -30,7 +30,7 @@ namespace GroupDocs.Search.Examples.CSharp
         public const string ArchivesPath = BasePath + @"Resources/Archives/";
         public const string BusinessDocumentsPath = BasePath + @"Resources/BusinessDocuments/";
 
-        public const string OldIndexPath = BasePath + @"Resources/Index_19_4/";
+        public const string OldIndexPath = BasePath + @"Resources/Index_26_8/";
 
         public const string DocumentsZHPath = BasePath + @"Resources/zh/";
 
@@ -133,7 +133,7 @@ namespace GroupDocs.Search.Examples.CSharp
 
             foreach (DirectoryInfo dir in source.GetDirectories())
             {
-                CopyFiles(dir.FullName, target.CreateSubdirectory(dir.FullName).FullName);
+                CopyFiles(dir.FullName, target.CreateSubdirectory(dir.Name).FullName);
             }
 
             foreach (FileInfo file in source.GetFiles())

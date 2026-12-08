@@ -129,8 +129,9 @@ namespace GroupDocs.Search.Examples.CSharp.AdvancedUsage.Indexing
 
             public string Recognize(OcrContext context)
             {
-                var buffer = new byte[context.ImageStream.Length];
-                context.ImageStream.Read(buffer, 0, buffer.Length);
+                var memoryStream = new MemoryStream((int)context.ImageStream.Length);
+                context.ImageStream.CopyTo(memoryStream);
+                var buffer = memoryStream.ToArray();
 
                 var path = Path.GetDirectoryName(Assembly.GetExecutingAssembly().Location);
                 path = Path.Combine(path, "tessdata");
