@@ -1,0 +1,18 @@
+﻿INVOICE
+
+Invoice number: INV-2023-0457
+Invoice date: 2023-03-31
+Due date: 2023-04-30
+
+Seller: Bluefin Analytics Ltd., Suite 1205, Riverside Tower, 25 Harbour Road
+Buyer: Harbor Logistics Inc., Accounts Payable, 7 Dock Street
+
+Description                                          Amount
+Route planning software subscription, March 2023     $4,800.00
+Monthly analytics report, March 2023                   $650.00
+Subtotal                                             $5,450.00
+Sales tax 8%                                           $436.00
+Total amount due                                     $5,886.00
+
+Payment terms: 30 days from the invoice date, in accordance with the Software Services Agreement of 2023-01-15.
+Please pay by bank transfer and quote the invoice number in the payment reference. The bank details are given on the reverse of this invoice. Overdue amounts bear a late payment charge of 1.5% per month.

@@ -28,10 +28,27 @@ namespace GroupDocs.Search.Examples.CSharp
         public const string LogPath = BasePath + @"Resources/Log/";
         public const string DocumentsUtf32Path = BasePath + @"Resources/DocumentsUtf32/";
         public const string ArchivesPath = BasePath + @"Resources/Archives/";
+        public const string BusinessDocumentsPath = BasePath + @"Resources/BusinessDocuments/";
 
         public const string OldIndexPath = BasePath + @"Resources/Index_19_4/";
 
         public const string DocumentsZHPath = BasePath + @"Resources/zh/";
+
+        // The folders of the model packages of the AI search.
+        // See the article "Models for AI search" of the documentation for the models and the preparation of their packages
+        public const string ModelsPath = @"C:/Models/";
+        public const string NeuralTermsModelPath = ModelsPath + @"opensearch-neural-sparse-encoding-multilingual-v1-int8";
+        public const string WordVectorsModelPath = ModelsPath + @"static-similarity-mrl-multilingual-v1";
+        public const string PassageVectorsModelPath = ModelsPath + @"multilingual-e5-small";
+        public const string RerankerModelPath = ModelsPath + @"mmarco-mMiniLMv2-L12-H384-v1";
+
+        // The language model of the AI search: a service with the chat completions API.
+        // The address is the one of Ollama on this computer; replace the name of the model by the name of a model of the service.
+        // See the article "Language models" of the documentation for the addresses of other services.
+        // The key of the API is needed by a cloud service only
+        public const string LanguageModelAddress = "http://localhost:11434/v1";
+        public const string LanguageModelName = "model-name";
+        public const string LanguageModelApiKey = null;
 
         public static void TraceLibraryVersion()
         {

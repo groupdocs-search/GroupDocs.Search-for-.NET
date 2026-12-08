@@ -1,0 +1,24 @@
+﻿SOFTWARE SERVICES AGREEMENT
+
+This Agreement is entered into on 2023-01-15 between Bluefin Analytics Ltd. (the "Provider") and Harbor Logistics Inc. (the "Customer").
+
+1. Services. The Provider hosts and supports its route planning software for the Customer and delivers the monthly analytics reports described in Appendix A.
+
+2. Term. The Agreement runs for twenty-four (24) months from 2023-01-15. It renews automatically for further periods of twelve months unless either party gives notice of non-renewal at least sixty (60) days before the end of the current period.
+
+3. Fees. The Customer pays a subscription fee of $4,800 per month. The Provider invoices the fees monthly, and the invoices are payable within thirty (30) days of the invoice date.
+
+4. Service levels. The Provider ensures that the software is available at least 99.5% of the time in each calendar month. If the availability is lower, the Customer receives a service credit of 5% of the monthly fee for each full percentage point below this target.
+
+5. Termination for convenience. Either party may terminate this Agreement for convenience by giving the other party ninety (90) days' written notice.
+
+6. Termination for breach. Either party may terminate this Agreement immediately by written notice if the other party commits a material breach and does not remedy it within thirty (30) days after being asked in writing to do so.
+
+7. Confidentiality. Each party keeps the confidential information of the other party secret and uses it only for the purposes of this Agreement. This obligation survives the end of the Agreement for five years.
+
+8. Liability. The total liability of either party under this Agreement is limited to the fees paid by the Customer in the twelve months before the claim.
+
+9. Governing law. This Agreement is governed by the laws of the State of New York.
+
+Signed for the Provider: Daniel Reed, Chief Executive Officer
+Signed for the Customer: Maria Lopez, Head of Operations

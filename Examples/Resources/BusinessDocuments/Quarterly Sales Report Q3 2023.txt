@@ -1,0 +1,20 @@
+﻿QUARTERLY SALES REPORT: Q3 2023
+Bluefin Analytics Ltd., Sales Department
+Period: 2023-07-01 to 2023-09-30
+
+Summary
+Revenue in the third quarter of 2023 was $1,420,000, which is 12% more than in the second quarter and 18% more than in the third quarter of 2022. The growth came mainly from new annual contracts for the route planning software.
+
+Revenue by product
+Route planning software: $860,000 (up 15% on the previous quarter)
+Analytics reports: $410,000 (up 9%)
+Consulting services: $150,000 (down 4%)
+
+Customers
+The company signed 14 new customers in the quarter and lost 3, a churn rate of 2.1%. The largest new contract is a two-year agreement with Harbor Logistics Inc.
+
+Analysis
+Annual contracts, which customers receive with a discount on the list price, made up 64% of the new bookings. Consulting revenue fell because two large projects ended in July and the consultants moved to the onboarding of new customers.
+
+Conclusions
+The sales team expects revenue of $1.50 to $1.55 million in the fourth quarter. To reach it, the team will focus on the renewals that are due in November and on the analytics reports for existing customers.

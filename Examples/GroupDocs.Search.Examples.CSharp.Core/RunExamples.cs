@@ -1,4 +1,5 @@
-﻿using GroupDocs.Search.Examples.CSharp.AdvancedUsage.CreatingAnIndex;
+﻿using GroupDocs.Search.Examples.CSharp.AdvancedUsage.AISearch;
+using GroupDocs.Search.Examples.CSharp.AdvancedUsage.CreatingAnIndex;
 using GroupDocs.Search.Examples.CSharp.AdvancedUsage.Indexing;
 using GroupDocs.Search.Examples.CSharp.AdvancedUsage.ManagingDictionaries;
 using GroupDocs.Search.Examples.CSharp.AdvancedUsage.Scaling;
@@ -203,6 +204,61 @@ namespace GroupDocs.Search.Examples.CSharp
 
             //WildcardSearch.QueryInTextForm();
             //WildcardSearch.QueryInObjectForm();
+
+            // AI Search ----------------------------------------------------------------------------------------------------
+
+            //AISearchQuickStart.Run();
+
+            //RankedSearch.PerformingASearch();
+            //RankedSearch.LimitingTheDocuments();
+            //RankedSearch.ChannelsAndPassages();
+
+            //ModelsForAISearch.LoadingAModelPackage();
+            //ModelsForAISearch.ConfiguringTheOnnxRuntime();
+
+            //EncodingDocuments.EncodingByTwoModels();
+            //EncodingDocuments.ProgressAndCancellation();
+            //EncodingDocuments.ChangingTheModel();
+
+            //SearchByNeuralTerms.EncodingAndSearching();
+            //SearchByNeuralTerms.SearchingWithoutTheModel();
+            //SearchByNeuralTerms.WhyAPassageIsFound();
+
+            //SearchByPassageVectors.WordVectorsModel();
+            //SearchByPassageVectors.OpeningAnEncodedIndex();
+            //SearchByPassageVectors.NeuralModelOfVectors();
+            //SearchByPassageVectors.OneModelForSeveralIndexes();
+            //SearchByPassageVectors.ModelOfYourApplication();
+
+            //RerankingPassages.NeuralReranker();
+            //RerankingPassages.SharedNeuralReranker();
+            //RerankingPassages.RerankerOfYourApplication();
+
+            //SemanticQueryExpansion.EnablingTheExpansion();
+            //SemanticQueryExpansion.ExpansionOptions();
+
+            //LanguageModels.ConnectingAService();
+            //LanguageModels.ConfiguringTheClient();
+            //LanguageModels.CountingRequestsAndTokens();
+            //LanguageModels.AddressWithParameters();
+            //LanguageModels.ImplementingTheInterface();
+
+            //NaturalLanguageQueries.TranslatingAndRunningARequest();
+            //NaturalLanguageQueries.TranslationOptions();
+
+            //AnswersWithCitations.AskingAQuestion();
+            //AnswersWithCitations.ShowingACitationInItsDocument();
+            //AnswersWithCitations.AnsweringByPermittedDocuments();
+
+            //DocumentCategories.SortingByTheIndexChannels();
+            //DocumentCategories.SortingWithALanguageModel();
+            //DocumentCategories.ReviewingTheDecisions();
+
+            //SuggestingSynonyms.GettingTheSuggestions();
+            //SuggestingSynonyms.WordsOfTheApplication();
+            //SuggestingSynonyms.AddingTheAcceptedSynonyms();
+            //SuggestingSynonyms.TakingMutualPairs();
+            //SuggestingSynonyms.WorkingInParts();
 
             // Managing Dictionaries ----------------------------------------------------------------------------------------------------
 

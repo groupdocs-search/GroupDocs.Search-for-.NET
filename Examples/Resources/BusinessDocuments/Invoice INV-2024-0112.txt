@@ -1,0 +1,18 @@
+﻿INVOICE
+
+Invoice No.: INV-2024-0112
+Date: 2024-02-12
+Seller: Clearwater Office Supplies, 88 Market Street
+Buyer: Bluefin Analytics Ltd., Suite 1205, Riverside Tower, 25 Harbour Road
+Order reference: PO-7781
+
+Item                                 Qty   Unit price     Amount
+Ergonomic office chair                 6      $289.00  $1,734.00
+Height-adjustable standing desk        4      $540.00  $2,160.00
+Printer paper, box of 5 reams         10       $32.50    $325.00
+Subtotal                                               $4,219.00
+Volume discount 5%                                      -$210.95
+Total due                                              $4,008.05
+
+Payment is due within 30 days of the invoice date. The goods remain the property of the seller until they are paid for in full.
+Thank you for your business.

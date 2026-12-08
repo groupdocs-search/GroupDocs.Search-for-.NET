@@ -9,6 +9,19 @@
     <Import_RootNamespace>GroupDocs.Search.Examples.CSharp</Import_RootNamespace>
   </PropertyGroup>
   <ItemGroup>
+    <Compile Include="$(MSBuildThisFileDirectory)AdvancedUsage\AISearch\AISearchQuickStart.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)AdvancedUsage\AISearch\AnswersWithCitations.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)AdvancedUsage\AISearch\DocumentCategories.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)AdvancedUsage\AISearch\EncodingDocuments.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)AdvancedUsage\AISearch\LanguageModels.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)AdvancedUsage\AISearch\ModelsForAISearch.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)AdvancedUsage\AISearch\NaturalLanguageQueries.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)AdvancedUsage\AISearch\RankedSearch.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)AdvancedUsage\AISearch\RerankingPassages.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)AdvancedUsage\AISearch\SearchByNeuralTerms.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)AdvancedUsage\AISearch\SearchByPassageVectors.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)AdvancedUsage\AISearch\SemanticQueryExpansion.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)AdvancedUsage\AISearch\SuggestingSynonyms.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)AdvancedUsage\CreatingAnIndex\UsingEvents.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)AdvancedUsage\CreatingAnIndex\UsingIndexRepository.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)AdvancedUsage\Indexing\CharacterReplacementDuringIndexing.cs" />
