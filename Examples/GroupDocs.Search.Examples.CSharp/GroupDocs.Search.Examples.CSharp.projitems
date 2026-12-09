@@ -16,6 +16,7 @@
     <Compile Include="$(MSBuildThisFileDirectory)AdvancedUsage\AISearch\LanguageModels.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)AdvancedUsage\AISearch\ModelsForAISearch.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)AdvancedUsage\AISearch\NaturalLanguageQueries.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)AdvancedUsage\AISearch\OnnxModelRuntime.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)AdvancedUsage\AISearch\RankedSearch.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)AdvancedUsage\AISearch\RerankingPassages.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)AdvancedUsage\AISearch\SearchByNeuralTerms.cs" />

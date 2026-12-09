@@ -16,6 +16,9 @@
     <PackageReference Include="GroupDocs.Viewer" Version="26.4.0" />
     <PackageReference Include="jieba.NET" Version="0.42.2" />
     <PackageReference Include="Microsoft.Azure.Storage.Blob" Version="11.2.3" />
+    <!-- ONNX Runtime for a processor, which runs the neural networks of the models through the file
+         AdvancedUsage\AISearch\OnnxModelRuntime.cs; Microsoft.ML.OnnxRuntime.Gpu or Microsoft.ML.OnnxRuntime.DirectML
+         instead for a video card -->
     <PackageReference Include="Microsoft.ML.OnnxRuntime" Version="1.22.1" />
     <PackageReference Include="System.Text.Encoding.CodePages" Version="9.0.2" />
     <PackageReference Include="Tesseract" Version="5.2.0" />
