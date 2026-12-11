@@ -2,6 +2,9 @@
 
 [GroupDocs.Search for .NET](https://products.groupdocs.com/search/net) helps build reliable, smart and feature-rich search application for your end-users, supporting all popular document formats. It extracts text and metadata from different files and performs search over all documents. In order to make search process fast and accurate, index is created and documents are added to it. Hence all the search queries or advanced searches are performed over the index.
 
+> **Use it from AI agents.** [GroupDocs.Search MCP Server](https://products.groupdocs.com/search/mcp/)
+> exposes this library to Claude, Cursor and GitHub Copilot as local tools: `docker run --rm -i -v $(pwd)/documents:/data ghcr.io/groupdocs-search/search-net-mcp:latest`.
+
 <p align="center">
 
   <a title="Download complete GroupDocs.Search for .NET source code" href="https://codeload.github.com/groupdocs-search/GroupDocs.Search-for-.NET/zip/master">
