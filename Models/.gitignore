@@ -1,0 +1,7 @@
+# The source files of the models, the converted networks and the packages: they are made by the scripts and are
+# not kept in the repository
+hf/
+onnx/
+packages/
+__pycache__/
+.venv/

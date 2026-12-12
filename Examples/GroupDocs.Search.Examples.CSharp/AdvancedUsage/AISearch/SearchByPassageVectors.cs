@@ -13,6 +13,10 @@ namespace GroupDocs.Search.Examples.CSharp.AdvancedUsage.AISearch
             string modelFolder = Utils.WordVectorsModelPath;
 
             Utils.PrintHeaderFromPath(indexFolder);
+            if (!Utils.AreModelsPrepared(modelFolder))
+            {
+                return;
+            }
 
             // Creating an index that stores the text of the documents
             IndexSettings settings = new IndexSettings();
@@ -42,6 +46,10 @@ namespace GroupDocs.Search.Examples.CSharp.AdvancedUsage.AISearch
             string modelFolder = Utils.WordVectorsModelPath;
 
             Utils.PrintHeaderFromPath(indexFolder);
+            if (!Utils.AreModelsPrepared(modelFolder))
+            {
+                return;
+            }
 
             // Creating an index and encoding its documents by the word vectors model
             IndexSettings settings = new IndexSettings();
@@ -74,6 +82,10 @@ namespace GroupDocs.Search.Examples.CSharp.AdvancedUsage.AISearch
             string modelFolder = Utils.PassageVectorsModelPath;
 
             Utils.PrintHeaderFromPath(indexFolder);
+            if (!Utils.AreModelsPrepared(modelFolder))
+            {
+                return;
+            }
 
             // Creating an index that stores the text of the documents
             IndexSettings settings = new IndexSettings();
@@ -105,6 +117,10 @@ namespace GroupDocs.Search.Examples.CSharp.AdvancedUsage.AISearch
             string query = "early termination by the tenant";
 
             Utils.PrintHeaderFromPath(@"./AdvancedUsage/AISearch/SearchByPassageVectors/OneModelForSeveralIndexes");
+            if (!Utils.AreModelsPrepared(modelFolder))
+            {
+                return;
+            }
 
             // The indexes store the text of their documents
             IndexSettings settings = new IndexSettings();

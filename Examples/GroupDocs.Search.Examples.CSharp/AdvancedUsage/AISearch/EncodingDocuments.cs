@@ -15,6 +15,10 @@ namespace GroupDocs.Search.Examples.CSharp.AdvancedUsage.AISearch
             string wordVectorsFolder = Utils.WordVectorsModelPath;
 
             Utils.PrintHeaderFromPath(indexFolder);
+            if (!Utils.AreModelsPrepared(neuralTermsFolder, wordVectorsFolder))
+            {
+                return;
+            }
 
             // Creating an index that stores the text of the documents
             IndexSettings settings = new IndexSettings();
@@ -48,6 +52,10 @@ namespace GroupDocs.Search.Examples.CSharp.AdvancedUsage.AISearch
             string modelFolder = Utils.NeuralTermsModelPath;
 
             Utils.PrintHeaderFromPath(indexFolder);
+            if (!Utils.AreModelsPrepared(modelFolder))
+            {
+                return;
+            }
 
             // Creating an index that stores the text of the documents
             IndexSettings settings = new IndexSettings();
@@ -95,6 +103,10 @@ namespace GroupDocs.Search.Examples.CSharp.AdvancedUsage.AISearch
             string modelFolder = Utils.PassageVectorsModelPath;
 
             Utils.PrintHeaderFromPath(indexFolder);
+            if (!Utils.AreModelsPrepared(wordVectorsFolder, modelFolder))
+            {
+                return;
+            }
 
             // Creating an index that stores the text of the documents
             IndexSettings settings = new IndexSettings();

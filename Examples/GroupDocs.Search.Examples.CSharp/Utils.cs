@@ -3,6 +3,7 @@ using GroupDocs.Search.Highlighters;
 using GroupDocs.Search.Options;
 using GroupDocs.Search.Results;
 using System;
+using System.Collections.Generic;
 using System.IO;
 using System.Linq;
 
@@ -34,9 +35,10 @@ namespace GroupDocs.Search.Examples.CSharp
 
         public const string DocumentsZHPath = BasePath + @"Resources/zh/";
 
-        // The folders of the model packages of the AI search.
-        // See the article "Models for AI search" of the documentation for the models and the preparation of their packages
-        public const string ModelsPath = @"C:/Models/";
+        // The folders of the model packages of the AI search: the "packages" folder of the "Models" folder of this repository,
+        // where the scripts of that folder write the packages (python prepare_models.py).
+        // See Models/README.md and the article "Models for AI search": https://docs.groupdocs.com/search/net/ai-search-models/
+        public const string ModelsPath = BasePath + @"../Models/packages/";
         public const string NeuralTermsModelPath = ModelsPath + @"opensearch-neural-sparse-encoding-multilingual-v1-int8";
         public const string WordVectorsModelPath = ModelsPath + @"static-similarity-mrl-multilingual-v1";
         public const string PassageVectorsModelPath = ModelsPath + @"multilingual-e5-small";
@@ -72,6 +74,47 @@ namespace GroupDocs.Search.Examples.CSharp
                 .TakeWhile(part => !(part.StartsWith("Index") && part.Length < 7))
                 .ToArray();
             PrintHeader(parts);
+        }
+
+        /// <summary>
+        /// Checks that the model packages of an example are prepared, and tells how to prepare the missing ones.
+        /// </summary>
+        /// <param name="modelFolders">The folders of the model packages.</param>
+        /// <returns>True if every package is prepared; false if the example is to be skipped.</returns>
+        public static bool AreModelsPrepared(params string[] modelFolders)
+        {
+            List<string> keys = new List<string>();
+            bool hasOtherModel = false;
+            foreach (string modelFolder in modelFolders)
+            {
+                if (File.Exists(Path.Combine(modelFolder, "model.json")))
+                {
+                    continue;
+                }
+
+                Console.WriteLine("The model package is not prepared: " + GetFullPath(modelFolder));
+                string key = GetModelKey(modelFolder);
+                if (key == null)
+                {
+                    hasOtherModel = true;
+                }
+                else if (!keys.Contains(key))
+                {
+                    keys.Add(key);
+                }
+            }
+
+            if (keys.Count == 0 && !hasOtherModel)
+            {
+                return true;
+            }
+
+            Console.WriteLine("The example is skipped. The packages are prepared by the scripts of the Models folder (Python 3.10 or later):");
+            Console.WriteLine("    cd " + GetFullPath(BasePath + @"../Models"));
+            Console.WriteLine("    pip install -r requirements.txt");
+            Console.WriteLine("    python prepare_models.py" + (hasOtherModel ? string.Empty : " --models " + string.Join(",", keys)));
+            Console.WriteLine("See Models/README.md and https://docs.groupdocs.com/search/net/ai-search-models/");
+            return false;
         }
 
         public static void TraceResult(string query, SearchResult result)
@@ -139,6 +182,24 @@ namespace GroupDocs.Search.Examples.CSharp
             foreach (FileInfo file in source.GetFiles())
             {
                 file.CopyTo(Path.Combine(target.FullName, file.Name), true);
+            }
+        }
+
+        private static string GetModelKey(string modelFolder)
+        {
+            // The keys of the models of the script prepare_models.py
+            switch (modelFolder)
+            {
+                case WordVectorsModelPath:
+                    return "word-vectors";
+                case NeuralTermsModelPath:
+                    return "neural-terms";
+                case PassageVectorsModelPath:
+                    return "passage-vectors";
+                case RerankerModelPath:
+                    return "reranker";
+                default:
+                    return null;
             }
         }
 

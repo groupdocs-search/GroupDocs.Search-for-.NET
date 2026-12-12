@@ -15,6 +15,10 @@ namespace GroupDocs.Search.Examples.CSharp.AdvancedUsage.AISearch
             string modelFolder = Utils.WordVectorsModelPath;
 
             Utils.PrintHeaderFromPath(indexFolder);
+            if (!Utils.AreModelsPrepared(modelFolder))
+            {
+                return;
+            }
 
             // Creating an index in the specified folder
             Index index = new Index(indexFolder, true);
@@ -50,6 +54,10 @@ namespace GroupDocs.Search.Examples.CSharp.AdvancedUsage.AISearch
             string modelFolder = Utils.WordVectorsModelPath;
 
             Utils.PrintHeaderFromPath(indexFolder);
+            if (!Utils.AreModelsPrepared(modelFolder))
+            {
+                return;
+            }
 
             // Creating an index in the specified folder
             Index index = new Index(indexFolder, true);

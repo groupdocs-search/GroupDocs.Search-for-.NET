@@ -206,6 +206,8 @@ namespace GroupDocs.Search.Examples.CSharp
             //WildcardSearch.QueryInObjectForm();
 
             // AI Search ----------------------------------------------------------------------------------------------------
+            // The examples that use models are skipped until the model packages are prepared by the scripts
+            // of the Models folder of the repository: see Models/README.md
 
             //AISearchQuickStart.Run();
 

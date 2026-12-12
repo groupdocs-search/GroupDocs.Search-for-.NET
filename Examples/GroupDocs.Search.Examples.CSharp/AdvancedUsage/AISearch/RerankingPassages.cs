@@ -14,6 +14,10 @@ namespace GroupDocs.Search.Examples.CSharp.AdvancedUsage.AISearch
             string modelFolder = Utils.RerankerModelPath;
 
             Utils.PrintHeaderFromPath(indexFolder);
+            if (!Utils.AreModelsPrepared(modelFolder))
+            {
+                return;
+            }
 
             // Creating an index that stores the text of the documents
             IndexSettings settings = new IndexSettings();
@@ -43,6 +47,10 @@ namespace GroupDocs.Search.Examples.CSharp.AdvancedUsage.AISearch
             string modelFolder = Utils.RerankerModelPath;
 
             Utils.PrintHeaderFromPath(indexFolder);
+            if (!Utils.AreModelsPrepared(modelFolder))
+            {
+                return;
+            }
 
             // The index stores the text of its documents
             IndexSettings settings = new IndexSettings();

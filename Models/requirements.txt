@@ -1,0 +1,9 @@
+# The Python packages of the scripts of this folder; Python 3.10 or later is needed.
+# Tested with Python 3.10, 3.13 and 3.14, numpy 2.2-2.5, onnx 1.23, onnxruntime 1.23-1.32, safetensors 0.8,
+# tokenizers 0.22-0.23 and huggingface_hub 2.7.
+huggingface_hub>=2.7
+numpy>=2.2
+onnx>=1.23
+onnxruntime>=1.23
+safetensors>=0.8
+tokenizers>=0.22

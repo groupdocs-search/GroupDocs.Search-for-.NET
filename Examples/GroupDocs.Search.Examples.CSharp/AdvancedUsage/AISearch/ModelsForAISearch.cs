@@ -11,6 +11,10 @@ namespace GroupDocs.Search.Examples.CSharp.AdvancedUsage.AISearch
             string modelFolder = Utils.WordVectorsModelPath;
 
             Utils.PrintHeaderFromPath(@"./AdvancedUsage/AISearch/ModelsForAISearch/LoadingAModelPackage");
+            if (!Utils.AreModelsPrepared(modelFolder))
+            {
+                return;
+            }
 
             // Reading the description of the model; the sizes of the files are checked
             ModelPackage package = ModelPackage.Load(modelFolder);
@@ -28,6 +32,10 @@ namespace GroupDocs.Search.Examples.CSharp.AdvancedUsage.AISearch
             string modelFolder = Utils.NeuralTermsModelPath;
 
             Utils.PrintHeaderFromPath(indexFolder);
+            if (!Utils.AreModelsPrepared(modelFolder))
+            {
+                return;
+            }
 
             // Creating an index that stores the text of the documents
             IndexSettings settings = new IndexSettings();
